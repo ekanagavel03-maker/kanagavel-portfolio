@@ -40,7 +40,7 @@ const PortfolioHome: React.FC = () => {
 export function App() {
   return (
     <MotionConfig reducedMotion="user">
-      <BrowserRouter>
+      <BrowserRouter basename={import.meta.env.BASE_URL}>
         <PageLoader />
         <CustomCursor />
         <Routes>

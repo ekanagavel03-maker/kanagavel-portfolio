@@ -73,7 +73,7 @@ export const PORTFOLIO_CONFIG = {
     "I'm Kanagavel, a passionate Software Engineer who enjoys building modern, scalable, user-friendly applications and turning ideas into impactful digital experiences.",
   location: 'Tamil Nadu, India',
   availability: 'Open to exciting opportunities and collaborations.',
-  resumePath: '/Kanagavel_Resume.pdf',
+  resumePath: `${import.meta.env.BASE_URL}Kanagavel_Resume.pdf`,
   resumeFileName: 'Kanagavel_Resume.pdf',
   contact: {
     emailDisplay: '[Add your email]',
