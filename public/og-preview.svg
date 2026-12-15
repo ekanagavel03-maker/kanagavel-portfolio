@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <radialGradient id="purpleGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 140) rotate(35) scale(520 380)">
+      <stop stop-color="#8B5CF6" stop-opacity="0.32" />
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="cyanGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 480) rotate(-25) scale(480 340)">
+      <stop stop-color="#22D3EE" stop-opacity="0.22" />
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#08090D" />
+  <rect width="1200" height="630" fill="url(#purpleGlow)" />
+  <rect width="1200" height="630" fill="url(#cyanGlow)" />
+  <rect x="48" y="48" width="1104" height="534" rx="28" fill="#111318" fill-opacity="0.72" stroke="rgba(255,255,255,0.1)" />
+  <circle cx="114" cy="116" r="7" fill="#22D3EE" />
+  <text x="136" y="123" fill="#A1A1AA" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="500">Tamil Nadu, India — Open to Opportunities</text>
+  <text x="96" y="245" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="76" font-weight="700" letter-spacing="-2">KANAGAVEL.</text>
+  <text x="96" y="318" fill="url(#accentGrad)" font-family="system-ui, -apple-system, sans-serif" font-size="38" font-weight="600">Software Engineer</text>
+  <text x="96" y="395" fill="#A1A1AA" font-family="system-ui, -apple-system, sans-serif" font-size="28">Building Digital Experiences Through Code.</text>
+  <rect x="96" y="458" width="320" height="54" rx="14" fill="url(#accentGrad)" fill-opacity="0.18" stroke="url(#accentGrad)" stroke-width="1.5" />
+  <text x="128" y="493" fill="#FFFFFF" font-family="monospace" font-size="22">Portfolio &amp; Engineering</text>
+</svg>
